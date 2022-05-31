@@ -14,11 +14,11 @@ name: [schema.]table_name[( |,)desc description]
 
 Can contain table comment (one-liner). Write `desc`, and after a space -- your description text:
 
-```
+``` yaml
   add:
   - name: table_1 desc My cool table
 ```
-```
+``` yaml
   add:
   - name: table_1, desc Can use comma here
 ```
@@ -28,7 +28,7 @@ Can contain table comment (one-liner). Write `desc`, and after a space -- your d
 
  Some examples:
 
-```
+``` yaml
   add:
   - name: data.table_1                                 desc Table description
     fields:
@@ -47,7 +47,7 @@ Can contain table comment (one-liner). Write `desc`, and after a space -- your d
 
  Some examples:
 
-```
+``` yaml
   remove:
   - name: table_1
 ```
@@ -71,7 +71,7 @@ Can contain table comment (one-liner). Write `desc`, and after a space -- your d
 
  Some examples:
 
-```
+``` yaml
   alter:
   - name: table_1
     new-name: table_2
