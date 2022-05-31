@@ -1,3 +1,11 @@
+[Configuring dbase](https://github.com/vagrod/dbase/wiki/Configuring-dbase)\
+..... [Use of aliases](https://github.com/vagrod/dbase/wiki/Aliases)\
+[Initialising database to work with dbase](https://github.com/vagrod/dbase/wiki/Initialising-database-to-work-with-dbase)\
+[Running patches on a database](https://github.com/vagrod/dbase/wiki/Running-patches-on-a-database)\
+[Universal script files](https://github.com/vagrod/dbase/wiki/Universal-script-files)\
+..... [Storage section](https://github.com/vagrod/dbase/wiki/Storage-section)\
+..... [Data section](https://github.com/vagrod/dbase/wiki/Data-section)
+
 # About
 
 `Dbase` utility is a cross-platform console application that relies on its configuration file to work. The configuration file can be edited "manually" or you can use `cli` commands designed to do so.
