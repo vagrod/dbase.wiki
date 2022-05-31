@@ -79,6 +79,6 @@ Can contain table comment (one-liner). Write `desc`, and after a space -- your d
       EmployeeId: add uuid, required
       OrderDescription: remove
       UserGuid: rename-to UserId
-      OrderId: add uuid required, fk Users.Guid, desc Link to an order
+      OrderId: add uuid required, fk Orders.Id, desc Link to an order
     order: 3
 ```
