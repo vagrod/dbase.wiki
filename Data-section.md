@@ -20,7 +20,7 @@ String data (as well as uuids) must be wrapped in a triple-single-quotes.
 
 Some examples:
 
-```
+``` yaml
   add:
   - storage: table_1
     fields:
@@ -48,7 +48,7 @@ clause: Order > 5
 
 Some examples:
 
-```
+``` yaml
   alter:
   - storage: table_1
     fields:
@@ -68,7 +68,7 @@ Some examples:
 
 Some examples:
 
-```
+``` yaml
   remove:
   - storage: table_1
     clause: table_1.EmployeeId = '59121b7b-930f-417c-8cf7-b5dda52c6935'
