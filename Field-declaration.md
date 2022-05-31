@@ -19,6 +19,7 @@ where `data_type_alias` is one of:
 If alias is unknown, `string` will be used by default.
 
 - `required` -- if set, the field will be declared as `not null`
+- `unique` -- if set, the field will be treated as identity (applicable only for `int` and `big`)
 - `key` -- if set, the field will become the primary key (PK)
 - `desc` -- custom field comment one-liner (description). If set, must be the last keyword
 - `fk` -- link to a different table (foreign key). After the space, you must specify the link, in a `[schema.]table.field` format
@@ -31,7 +32,7 @@ OrderGuid: uuid fk data.Orders.Guid
 Guid: uuid, key
 Id: big key desc Employee key
 ExternalKey: uuid, required
-UniqueNumber: int required
+UniqueNumber: int unique, required
 Name: string-500, desc Object disnplay name
 Comment: string
 ```
