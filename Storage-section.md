@@ -64,7 +64,7 @@ Can contain table comment (one-liner). Write `desc`, and after a space -- your d
 <table>
 <tr><td>Action</td><td>Синтаксис</td></tr>
 <tr><td>Remove the field</td><td>remove</td></tr>
-<tr><td>Add a new field</td><td>add + <a href="https://github.com/vagrod/dbase/wiki/Field-declaration">field declaration syntax</a><br /><strong>Restrictions: </strong>cannot use PK here</td></tr>
+<tr><td>Add a new field</td><td>add + <a href="https://github.com/vagrod/dbase/wiki/Field-declaration">field declaration syntax</a><br /><strong>Restrictions: </strong>cannot use PK here and <strong>unique</strong> keyword</td></tr>
 <tr><td>Renaming field</td><td>rename-to new_name</td></tr>
 </tr>
 </table>
