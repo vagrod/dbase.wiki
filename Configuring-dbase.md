@@ -55,4 +55,4 @@ If `backupFolder` is not set, database won't be backed up before execution of sc
 
 `noPreprocessing` works the same for *MSSQL* and *PostgreSQL*. If `options.noPreprocessing` is not set, or is set to `false`, every script will be split into the N smaller scripts by the "GO" ("COMMIT") keywords. These pieces after that will be wrapped into a new transaction and wil be executed inside it. If `noPreprocessing` is `true`, the script will be executed as-is.
 
-`strictVersioning` flag tells if [restricted versioning](https://github.com/vagrod/dbase/wiki) will be allied for this server.
+`strictVersioning` flag tells if [restricted versioning](https://github.com/vagrod/dbase/wiki) will be applied for this server.
