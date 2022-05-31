@@ -10,7 +10,7 @@ The `-help` command will show brief instructions.
 
 When `dbase` starts, it will always whow its version number (except the `-print` command).
 
-## Strict versioning
+# Strict versioning
 
 If a folder with patches is specified, the utility will take those whose version is larger than the version that was last applied to a database. Thus, the processing speed does not depend on the number of files in the folder -- because those which had been already applied, will be "cut off" before processing. 
 If the version of the first patch does not pass validation with the current database version, an error will be returned. If versions of any two adjacent patches do not pass the same test, an error will be returned.
