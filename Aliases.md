@@ -13,7 +13,7 @@ You can edit aliases by hand in `config.yaml`, inside the `aliases`section:
 ## How they applied
 
 If you want to use alias inside your script file, just do it like so:
- `$(имя_алиаса)` 
+ `$(alias_name)` 
 
 
 If you use [universal scripts](https://github.com/vagrod/dbase/wiki/Universal-script-files), aliases will be replaced by their values after the yaml is translated into the sql code.
