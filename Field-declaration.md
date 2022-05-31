@@ -32,7 +32,7 @@ OrderGuid: uuid fk data.Orders.Guid
 Guid: uuid, key
 Id: big key desc Employee key
 ExternalKey: uuid, required
-UniqueNumber: int unique, required
-Name: string-500, desc Object disnplay name
+UniqueNumber: int unique ordinal, required
+Name: string-500, desc Object display name
 Comment: string
 ```
