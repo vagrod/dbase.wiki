@@ -1,6 +1,6 @@
 [Configuring dbase](https://github.com/vagrod/dbase/wiki/Configuring-dbase)\
 ..... [Use of aliases](https://github.com/vagrod/dbase/wiki/Aliases)\
-[Initialising database to work with dbase](https://github.com/vagrod/dbase/wiki/Initialising-database-to-work-with-dbase)\
+[Initializing database to work with dbase](https://github.com/vagrod/dbase/wiki/Initializing-database-to-work-with-dbase)\
 [Running patches on a database](https://github.com/vagrod/dbase/wiki/Running-patches-on-a-database)\
 [Universal script files](https://github.com/vagrod/dbase/wiki/Universal-script-files)\
 ..... [Storage section](https://github.com/vagrod/dbase/wiki/Storage-section)\
