@@ -1,6 +1,6 @@
 `field_name: data_type_alias( |,)[required( |,)[fk [schema.]table_name.field_name( |,)]][key][( |,)desc description]`
 
-where `data_type_alias` if one of:
+where `data_type_alias` is one of:
 
 <table>
 <tr><td>Alias</td><td>Description</td><td>MSSQL</td><td>PostgreSQL</td></tr>
