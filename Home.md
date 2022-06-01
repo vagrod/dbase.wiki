@@ -12,13 +12,13 @@
 
 `Dbase` utility is a cross-platform console application that relies on its configuration file to work. The configuration file can be edited "manually" or you can use `cli` commands designed to do so.
 
-Each update script with a specific version is called a patch. You can tell the utility to run a folder of patches or one individual patch on any configured source (server and database). Supported `MS SQL` and `PostgreSQL`. The utility can be extended to work with any data source, even a file system.
+Each update script with a specific version is called a patch. You can tell the utility to run a folder of patches or one individual patch on any configured source (server and database). Supported `MS SQL` and `PostgreSQL`. The utility can be extended to work with any data source, even a file system if you want to be weird like that :)
 
 The patch can have any extension in the filename.
 
 The `-help` command will show brief instructions.
 
-When `dbase` starts, it will always whow its version number (except the `-print` command).
+When `dbase` starts, it will always show its version number (except the `-print` command).
 
 # Strict versioning
 
