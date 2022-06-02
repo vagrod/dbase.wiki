@@ -1,12 +1,12 @@
 [Configuring dbase](https://github.com/vagrod/dbase/wiki/Configuring-dbase)\
-├── [Use of aliases](https://github.com/vagrod/dbase/wiki/Aliases)\
+└── [Use of aliases](https://github.com/vagrod/dbase/wiki/Aliases)\
 [Initializing database to work with dbase](https://github.com/vagrod/dbase/wiki/Initializing-database-to-work-with-dbase)\
 [Running patches on a database](https://github.com/vagrod/dbase/wiki/Running-patches-on-a-database)
 
 [Universal script files](https://github.com/vagrod/dbase/wiki/Universal-script-files)\
 ├── [Field declaration syntax](https://github.com/vagrod/dbase/wiki/Field-declaration)\
 ├── [Storage section](https://github.com/vagrod/dbase/wiki/Storage-section)\
-├── [Data section](https://github.com/vagrod/dbase/wiki/Data-section)
+└── [Data section](https://github.com/vagrod/dbase/wiki/Data-section)
 
 # About
 
