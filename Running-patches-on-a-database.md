@@ -2,7 +2,7 @@ Database must be [initialized to work with dbase](https://github.com/vagrod/dbas
 
 ## Running a set of patches
 
-If you want to execure patches located in a aprticular folder, run:
+If you want to execure patches located in a particular folder, run:
 
 `dbase -run database_name config_name path_to_patches [/silent]`
 
