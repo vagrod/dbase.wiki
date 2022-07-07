@@ -9,10 +9,11 @@
 └── [Data section](https://github.com/vagrod/dbase/wiki/Data-section)
 
 # About
+Dbase is a tool for keeping a remote server data storage (mssql, postgresql. etc.) up to date with versioned script files. Scripts can be either in a native to your server format, or in dbase universal scripts format.
 
-`Dbase` utility is a cross-platform console application that relies on its configuration file to work. The configuration file can be edited "manually" or you can use `cli` commands designed to do so.
+`Dbase` utility is a cross-platform console application that relies on its configuration file to work. The configuration file can be edited manually or you can use `cli` commands designed to do so.
 
-Each update script with a specific version is called a patch. You can tell the utility to run a folder of patches or one individual patch on any configured source (server and database). Supported `MS SQL` and `PostgreSQL`. The utility can be extended to work with any data source, even a file system if you want to be weird like that :)
+Each update script with a specific version is called a patch. You can tell the utility to run a folder of patches or one individual patch on any configured source (server and database). `MS SQL` and `PostgreSQL` are supported. The utility can be extended to work with any data source, even a file system if you want to be weird like that :)
 
 The patch can have any extension in the filename.
 
