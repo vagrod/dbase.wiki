@@ -13,7 +13,7 @@ You will be asked to choose server type
 Next, answer all the wizard questions -- and save this confiuration.
 It will be saved into the `config.yaml` file located in the same directory as `dbase` executable.
 
-Note that for `mssql`, `DATA / LOG` folder and `backup folder` paths are relative to the database server machine, not the machine `dbase` is running on.
+Note that for `mssql`, `DATA / LOG` folder and `backup folder` paths are relative to the database server machine, not the machine `dbase` is running on. Thou they can be same of course.
 
 ## Changing configuration
 
