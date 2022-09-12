@@ -6,7 +6,7 @@ Then, when you execute the `-run` command, you specify the server configuration 
 ## Adding a new configuration
 
 Execute
-`dbase -add-server config-name`
+`dbase -add-server [name]`
 
 You will be asked to choose server type
 
@@ -17,13 +17,13 @@ Note that for `mssql`, `DATA / LOG` folder and `backup folder` paths are relativ
 
 ## Changing configuration
 
-`dbase -edit-server config-name`
+`dbase -edit-server [name]`
 
 Will start the wizard, similar to the previous one.
 
 ## Removing configuration
 
-`dbase -remove-server config-name`
+`dbase -remove-server [name]`
 
 ## Configuration file format
 
